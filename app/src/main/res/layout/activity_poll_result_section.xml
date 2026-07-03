@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".PollResultSection">
+
+    <TextView
+        android:id="@+id/poll_results_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Poll Results:"
+        android:textSize="18sp"
+        android:layout_marginTop="32dp"
+        android:visibility="gone" />
+
+    <!-- Example of displaying poll results -->
+    <TextView
+        android:id="@+id/poll_result_option_1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Academic Grievance: 45%"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/poll_result_option_2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Financial Grievance: 35%"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/poll_result_option_3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hostel/Accommodation Grievance: 10%"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/poll_result_option_4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Infrastructure Grievance: 10%"
+        android:visibility="gone" />
+
+</RelativeLayout>

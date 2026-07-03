@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".PollActivity1"
+    android:background="@drawable/border">
+
+    <TextView
+        android:id="@+id/text"
+        android:text="Poll Selection"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="@color/purple"
+        android:gravity="center"
+        android:layout_marginTop="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        />
+
+    <TextView
+        android:id="@+id/poll_question_2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="How satisfied are you with the grievance redressal process?"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginTop="100dp"
+        android:layout_marginBottom="16dp"
+        android:layout_marginStart="10dp"/>
+
+    <!-- Poll Options for Question 2 -->
+    <RadioGroup
+        android:id="@+id/radioGroup_poll_options_2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/poll_question_2"
+        android:layout_marginBottom="16dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="30dp">
+
+        <RadioButton
+            android:id="@+id/radio_option_satisfied"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Satisfied"
+            android:textSize="25sp" />
+
+        <RadioButton
+            android:id="@+id/radio_option_neutral"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Neutral"
+            android:textSize="25sp" />
+
+        <RadioButton
+            android:id="@+id/radio_option_dissatisfied"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dissatisfied"
+            android:textSize="25sp" />
+    </RadioGroup>
+
+    <!-- Submit Button -->
+    <Button
+        android:id="@+id/submit_poll_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Submit"
+        android:textSize="30dp"
+        android:textStyle="bold"
+        android:layout_below="@+id/radioGroup_poll_options_2"
+        android:layout_marginTop="24dp"
+        android:layout_centerHorizontal="true"/>
+
+    <TextView
+        android:id="@+id/poll_results_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Poll Results:"
+        android:textSize="18sp"
+        android:layout_marginTop="32dp"
+        android:visibility="gone" />
+
+    <!-- Example of displaying poll results -->
+    <TextView
+        android:id="@+id/poll_result_option_1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Academic Grievance: 45%"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/poll_result_option_2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Financial Grievance: 35%"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/poll_result_option_3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hostel/Accommodation Grievance: 10%"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/poll_result_option_4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Infrastructure Grievance: 10%"
+        android:visibility="gone" />
+
+
+</RelativeLayout>

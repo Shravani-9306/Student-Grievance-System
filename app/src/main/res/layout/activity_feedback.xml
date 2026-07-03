@@ -1,0 +1,155 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@drawable/d">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="We Value Your Feedback"
+            android:layout_marginTop="20dp"
+            android:textSize="26sp"
+            android:textColor="@color/purple"
+            android:layout_gravity="center"
+            android:paddingBottom="20dp"
+            android:textStyle="bold" />
+
+        <!-- Name Field -->
+        <EditText
+            android:id="@+id/etName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Your Name (Optional)"
+            android:background="@drawable/rounded_box"
+            android:padding="12dp"
+            android:layout_marginTop="15dp"
+            android:textColorHint="#95A5A6" />
+
+        <!-- Email Field -->
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Your Email (Optional)"
+            android:background="@drawable/rounded_box"
+            android:padding="12dp"
+            android:layout_marginTop="13dp"
+            android:textColorHint="#95A5A6" />
+
+        <!-- Emoji Rating System -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="25dp">
+
+            <!-- Emojis for Rating -->
+            <TextView
+                android:id="@+id/emoji1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="😟"
+                android:textSize="40sp"
+                android:layout_margin="5dp" />
+
+            <TextView
+                android:id="@+id/emoji2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="😕"
+                android:textSize="40sp"
+                android:layout_margin="5dp" />
+
+            <TextView
+                android:id="@+id/emoji3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="😐"
+                android:textSize="40sp"
+                android:layout_margin="5dp" />
+
+            <TextView
+                android:id="@+id/emoji4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🙂"
+                android:textSize="40sp"
+                android:layout_margin="5dp" />
+
+            <TextView
+                android:id="@+id/emoji5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="😃"
+                android:textSize="40sp"
+                android:layout_margin="5dp" />
+        </LinearLayout>
+
+        <!-- Feedback Text Area -->
+        <EditText
+            android:id="@+id/etFeedback"
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:hint="Write your feedback here..."
+            android:background="@drawable/rounded_box"
+            android:padding="12dp"
+            android:layout_marginTop="25dp"
+            android:gravity="top"
+            android:textColorHint="#95A5A6"
+            android:inputType="textMultiLine" />
+
+        <!-- Anonymous Feedback Toggle -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Submit Anonymously"
+                android:textSize="20sp"
+                android:textColor="#34495E" />
+            <Switch
+                android:id="@+id/switchAnonymous"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginLeft="10dp" />
+        </LinearLayout>
+
+        <!-- Submit and Reset Buttons -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="50dp">
+
+            <Button
+                android:id="@+id/btnSubmit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Submit"
+                android:backgroundTint="#27AE60"
+                android:textColor="#FFF"
+                android:layout_marginRight="16dp" />
+
+            <Button
+                android:id="@+id/btnReset"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Reset"
+                android:backgroundTint="#BDC3C7"
+                android:textColor="#FFF" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

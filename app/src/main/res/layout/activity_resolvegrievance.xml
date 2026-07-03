@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".Resolvegrievance"
+    android:background="@drawable/border">
+
+
+
+        <!-- Grievance Title -->
+        <TextView
+            android:id="@+id/grievance_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Grievance Title"
+            android:textSize="18sp"
+            android:layout_marginTop="10dp"
+            android:textStyle="bold"/>
+
+        <!-- Grievance Description -->
+        <TextView
+            android:id="@+id/grievance_description"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Grievance Description"
+            android:textSize="16sp"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Solution Input -->
+        <EditText
+            android:id="@+id/solution_input"
+            android:layout_width="match_parent"
+            android:layout_height="480dp"
+            android:hint="Enter solution"
+            android:inputType="textMultiLine"
+            android:layout_marginTop="16dp"/>
+
+        <!-- Submit Solution Button -->
+        <Button
+            android:id="@+id/submit_solution_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Submit Solution"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp"/>
+    </LinearLayout>
+

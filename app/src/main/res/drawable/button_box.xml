@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <shape xmlns:android="http://schemas.android.com/apk/res/android">
+        <!-- Background color of the button -->
+        <solid android:color="#FFFFFF" />
+
+        <!-- Corner radius for rounded corners -->
+        <corners android:radius="16dp" />
+
+        <!-- Border for the box -->
+        <stroke
+            android:width="2dp"
+            android:color="#6200EE" />
+
+        <!-- Optional padding inside the box -->
+        <padding
+            android:left="16dp"
+            android:top="8dp"
+            android:right="16dp"
+            android:bottom="8dp" />
+    </shape>
+</selector>

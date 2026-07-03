@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="toolbar_background">#8A2BE2</color>
+    <color name="bottom_nav_color">#FF0000</color>
+    <color name="colorPrimary">#6200EE</color> <!-- Purple shade -->
+    <color name="colorAccent">#03DAC5</color>  <!-- Cyan shade -->
+    <color name="colorPrimaryDark">#3700B3</color>
+    <color name="cardBackgroundColor">#FFFFFF</color> <!-- Card background -->
+    <color name="notificationTextColor">#757575</color> <!-- Text color for notification list -->
+    <color name="notificationIconColor">#FF5722</color> <!-- Tint color for notification icon -->
+    <color name="purple">#800080</color> <!-- Example color for purple -->
+    <color name="person">#757575</color>
+    <color name="purple_dark">#800080</color> <!-- Example hex value for purple -->
+    <color name="default_emoji_color">#9E9E9E</color>
+    <color name="selected_emoji_color">#FFC107</color>
+    <color name="green">#00FF00</color>
+
+
+
+
+</resources>

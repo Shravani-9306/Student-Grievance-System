@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/tvGrievance"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Grievance Title"
+        android:textSize="18sp"
+        android:textColor="@android:color/black" />
+
+    <TextView
+        android:id="@+id/grievanceDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Grievance Description"
+        android:textSize="16sp"
+        android:textColor="@android:color/darker_gray" />
+
+
+    <TextView
+        android:id="@+id/tvAdminSolution"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Solution"/>
+
+
+</LinearLayout>

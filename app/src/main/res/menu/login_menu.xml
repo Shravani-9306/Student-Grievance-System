@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/student"
+        android:title="@string/student"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/admin"
+        android:title="@string/admin"
+        app:showAsAction="never" />
+
+</menu>
+

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Title for Grievance Type -->
+    <TextView
+        android:id="@+id/tvGrievanceTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Grievance Title"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="16dp" />
+
+    <!-- History details of the selected grievance -->
+    <TextView
+        android:id="@+id/tvGrievanceHistory"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Grievance history details will be shown here."
+        android:textSize="16sp"
+        android:textColor="@android:color/black" />
+
+</LinearLayout>

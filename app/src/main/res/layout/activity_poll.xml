@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".PollActivity"
+    android:background="@drawable/border">
+
+    <TextView
+        android:id="@+id/text"
+        android:text="Poll Selection"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="@color/purple"
+        android:gravity="center"
+        android:layout_marginTop="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        />
+
+    <TextView
+        android:id="@+id/poll_question"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="What is your preferred grievance category?"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginTop="100dp"
+        android:layout_marginStart="10dp"/>
+
+    <RadioGroup
+        android:id="@+id/radioGroup_poll_options"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/poll_question"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="20dp">
+
+        <!-- First RadioButton option -->
+        <RadioButton
+            android:id="@+id/radio_academic_grievance"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Academic Grievance"
+            android:textSize="20sp"/>
+
+        <!-- Second RadioButton option -->
+        <RadioButton
+            android:id="@+id/radio_financial_grievance"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Financial Grievance"
+            android:textSize="20sp"/>
+
+        <!-- Third RadioButton option -->
+        <RadioButton
+            android:id="@+id/radio_hostel_grievance"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hostel/Accommodation Grievance"
+            android:textSize="20sp"/>
+
+        <!-- Fourth RadioButton option -->
+        <RadioButton
+            android:id="@+id/radio_infrastructure_grievance"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Infrastructure Grievance"
+            android:textSize="20sp"/>
+
+        <!-- Add more options as needed -->
+    </RadioGroup>
+
+    <!-- Submit button for poll selection -->
+    <Button
+        android:id="@+id/submit_poll_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Next"
+        android:textSize="30dp"
+        android:textStyle="bold"
+        android:layout_below="@id/radioGroup_poll_options"
+        android:layout_marginTop="24dp"
+        android:layout_centerHorizontal="true"/>
+
+</RelativeLayout>

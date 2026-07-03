@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ViewStatus"
+    android:orientation="vertical"
+    android:background="@drawable/border">
+
+    <TextView
+        android:id="@+id/text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:gravity="center"
+        android:text="Status of Your Submitted Grievance"
+        android:textColor="@color/purple"
+        android:textSize="30sp"
+        android:textStyle="bold" />
+<TextView
+    android:id="@+id/statusTextView"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Status:"
+    android:layout_marginTop="50dp"
+    android:textSize="25dp"
+    android:textStyle="bold"
+    android:layout_marginStart="10dp"/>
+
+<TextView
+    android:id="@+id/solutionTextView"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Admin Solution:"
+    android:layout_marginTop="30dp"
+    android:textSize="25dp"
+    android:textStyle="bold"
+    android:layout_marginStart="10dp"/>
+
+</LinearLayout>
